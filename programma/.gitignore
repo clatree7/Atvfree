@@ -1,0 +1,5 @@
+# Orari scaricati sul tuo computer: non vanno ripubblicati
+app/dati/guida.js
+app/dati/guida.nuovo
+__pycache__/
+*.pyc

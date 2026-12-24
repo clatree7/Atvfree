@@ -1,0 +1,2 @@
+# A tv usa solo la libreria standard di Python (3.8 o più recente).
+# Non c'è nessun pacchetto da installare: "pip install -r requirements.txt" è facoltativo e non scarica niente.

@@ -1,0 +1,9 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A tv • Guida e ricerca</title>
+<link rel="stylesheet" href="stile.css"></head><body>
+<main><header><button class="logo" data-go="home"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.1"><circle cx="16" cy="16" r="13"/><ellipse cx="16" cy="16" rx="6" ry="13" transform="rotate(32 16 16)"/><path d="M4 10Q12 21 28 22M4 22Q18 19 26 7"/></svg>A <b>tv</b></button><nav id="nav"></nav><span class="badge">free 1.0</span><button class="tele" data-go="tele" aria-label="Telecomando">Telecomando</button><button class="exit" data-go="exit" aria-label="Esci da A tv">✕ Esci</button></header><div id="view"><noscript>A tv ha bisogno di JavaScript.</noscript></div><aside id="telecomando" aria-label="Telecomando" hidden></aside></main>
+<dialog id="dialog"></dialog><dialog id="avviso" aria-label="Avviso"></dialog><div id="notice" role="status" hidden></div><input id="m3u" type="file" accept=".m3u,.m3u8,audio/x-mpegurl" hidden>
+<script src="hls.min.js"></script>
+<script src="dati/catalogo.js"></script>
+<script src="dati/guida.js"></script>
+<script src="atv.js"></script>
+</body></html>
